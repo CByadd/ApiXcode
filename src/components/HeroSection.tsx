@@ -42,14 +42,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenContactModal }) 
 
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
-              <button
-                onClick={onOpenContactModal}
+              <a
+                href="https://forms.google.com"
+                target="_blank"
+                rel="noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 rounded-xl hover:from-blue-700 hover:to-indigo-800 transition-all duration-200 shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/35 group"
               >
                 <Rocket className="w-4 h-4 text-cyan-300" />
                 <span>Get Started</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </a>
 
               <a
                 href="#services"

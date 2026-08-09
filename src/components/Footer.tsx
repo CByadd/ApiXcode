@@ -81,7 +81,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContactModal }) => {
               <li><a href="#projects" className="hover:text-white transition-colors">Featured Work</a></li>
               <li><a href="#process" className="hover:text-white transition-colors">Our Process</a></li>
               <li><a href="#testimonials" className="hover:text-white transition-colors">Client Reviews</a></li>
-              <li><button onClick={onOpenContactModal} className="hover:text-blue-400 transition-colors text-left font-bold text-blue-400">Get Started</button></li>
+              <li><a href="https://forms.google.com" target="_blank" rel="noreferrer" className="hover:text-blue-400 transition-colors text-left font-bold text-blue-400">Get Started</a></li>
             </ul>
           </div>
 
